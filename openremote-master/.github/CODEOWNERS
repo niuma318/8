@@ -1,0 +1,9 @@
+# Replace these placeholders with your internal team or user handles.
+* @your-org/platform-team
+
+/manager/ @your-org/backend-team
+/model/ @your-org/backend-team
+/ui/ @your-org/frontend-team
+/deployment/ @your-org/platform-team
+/container/ @your-org/platform-team
+/kubernetes/ @your-org/platform-team
